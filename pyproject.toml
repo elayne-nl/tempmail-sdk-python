@@ -1,0 +1,21 @@
+[project]
+name = "tempmail-nl"
+version = "0.1.0"
+description = "Test inboxes for your e2e tests and AI agents: create an inbox, wait for the mail, check links, codes and deliverability."
+requires-python = ">=3.9"
+license = { text = "MIT" }
+readme = "README.md"
+authors = [{ name = "Elayne B.V.", email = "info@elayne.nl" }]
+keywords = ["email", "testing", "e2e", "inbox", "deliverability", "spf", "dkim", "dmarc"]
+dependencies = []
+
+[project.urls]
+Documentation = "https://tempmail.nl/docs/api"
+Source = "https://github.com/elayne-nl/tempmail-sdk-python"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["tempmail_nl"]
